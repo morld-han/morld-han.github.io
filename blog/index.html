@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog · Blue Signal</title>
+    <meta name="description" content="Articles on software, mathematics and experiments.">
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/layout.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/pages.css">
+    <script defer src="/assets/js/navigation.js"></script>
+    <script defer src="/assets/js/main.js"></script>
+    <script defer src="/assets/js/blog.js"></script>
+</head>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="wrap bar">
+            <button hidden class="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+            <nav id="navigation" aria-label="Main">
+                <a href="/">Home</a>
+                <a href="/projects/">Projects</a>
+                <a href="/research/">Research</a>
+                <a href="/blog/" aria-current="page">Blog</a>
+                <a href="/notes/">Notes</a>
+                <a href="/about/">About</a>
+            </nav>
+            <a class="github" href="https://github.com/morld-han">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+    </header>
+    <main id="main">
+        <div class="wrap page-head">
+            <p class="label">Writing</p>
+            <h1>Blog</h1>
+            <p class="lead">Long-form articles on software, mathematics and experiments.</p>
+        </div>
+        <div class="wrap section">
+            <div class="filters" hidden>
+                <input type="search" aria-label="Search posts" placeholder="Search posts">
+                <select aria-label="Category"><option value="">All categories</option></select>
+                <button type="button" class="link">Reset</button>
+            </div>
+            <p role="status"></p>
+            
+            <article class="entry" lang="zh-CN">
+                <time datetime="2026-12-13">2026-12-13</time>
+                <div>
+                    <h2><a href="/blog/my-first-math/">数学公式测试</a></h2>
+                    <p>测试数学公式排版。</p>
+                </div>
+                <span class="topic">Mathematics</span>
+            </article>
+
+            <article class="entry" lang="zh-CN">
+                <time datetime="2026-12-13">2026-12-13</time>
+                <div>
+                    <h2><a href="/blog/my-first-post/">Test</a></h2>
+                    <p>博客发布测试。</p>
+                </div>
+                <span class="topic">Test</span>
+            </article>
+        </div>
+    </main>
+    <footer class="wrap footer">
+        <p>© <span id="year"></span> Blue Signal. Built with HTML, CSS and JavaScript.</p>
+        <a href="#top">Back to top ↑</a>
+    </footer>
+</body>
+</html>

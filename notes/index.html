@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notes · Blue Signal</title>
+    <meta name="description" content="A place for technical notes, mathematical ideas and records of experiments.">
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/layout.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/pages.css">
+    <script defer src="/assets/js/navigation.js"></script>
+    <script defer src="/assets/js/main.js"></script>
+</head>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="wrap bar">
+            <button hidden class="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+            <nav id="navigation" aria-label="Main">
+                <a href="/">Home</a>
+                <a href="/projects/">Projects</a>
+                <a href="/research/">Research</a>
+                <a href="/blog/">Blog</a>
+                <a href="/notes/" aria-current="page">Notes</a>
+                <a href="/about/">About</a>
+            </nav>
+            <a class="github" href="https://github.com/morld-han">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+    </header>
+    <main id="main">
+        <div class="wrap page-head">
+            <p class="label">Knowledge archive</p>
+            <h1>Notes</h1>
+            <p class="lead">A place for technical notes, mathematical ideas and records of experiments.</p>
+        </div>
+        <div class="wrap section">
+            <ul id="archive" hidden></ul>
+            <p class="note">No notes published yet.</p>
+            <template id="note-item">
+                <li class="row note">
+                    <a class="link"></a>
+                    <span class="tags"></span>
+                    <time></time>
+                </li>
+            </template>
+        </div>
+    </main>
+    <footer class="wrap footer">
+        <p>© <span id="year"></span> Blue Signal. Built with HTML, CSS and JavaScript.</p>
+        <a href="#top">Back to top ↑</a>
+    </footer>
+</body>
+</html>

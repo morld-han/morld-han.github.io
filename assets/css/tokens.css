@@ -1,0 +1,17 @@
+:root {
+    color-scheme: dark;
+    --color-primary: #0078D7;
+    --color-primary-light: #56B4FF;
+    --color-primary-hover: #006CC1;
+    --color-background: #0B1117;
+    --color-surface: #111B26;
+    --color-surface-raised: #162433;
+    --color-text: #EAF2F8;
+    --color-text-muted: #A5B4C2;
+    --color-border: #26394A;
+    --white: #fff;
+    --grid: color-mix(in srgb, var(--color-primary) 12%, transparent);
+    --glow: color-mix(in srgb, var(--color-primary) 17%, transparent);
+    --width: 1160px;
+    --mono: "Cascadia Mono", Consolas, monospace;
+}

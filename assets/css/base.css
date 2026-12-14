@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body, h1, h2, h3, p, figure { margin: 0; }
+body {
+    background: var(--color-background);
+    color: var(--color-text);
+    font: 16px/1.65 "Segoe UI", system-ui, sans-serif;
+}
+h1, h2, h3 { line-height: 1.15; letter-spacing: -.035em; font-weight: 650; }
+h1 { font-size: clamp(44px, 6vw, 72px); }
+h2 { font-size: clamp(27px, 3vw, 36px); }
+h3 { font-size: 23px; }
+p { color: var(--color-text-muted); }
+button, a { color: inherit; font: inherit; cursor: pointer; transition: color .18s, background-color .18s, border-color .18s; }
+a { text-decoration: none; }
+button { background: transparent; border: 0; }
+a:hover { color: var(--color-primary-light); }
+:focus-visible { outline: 3px solid var(--color-primary-light); outline-offset: 5px; }
+img, canvas { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+}

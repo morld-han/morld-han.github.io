@@ -1,144 +1,139 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="morld's personal website.">
-
-    <title>morld — Personal Website</title>
-
-    <link rel="stylesheet" href="assets/css/style.css">
-    <script src="assets/js/main.js" defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blue Signal</title>
+    <meta name="description" content="Software projects, research questions and technical notes.">
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/layout.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/pages.css">
+    <script defer src="/assets/js/navigation.js"></script>
+    <script defer src="/assets/js/main.js"></script>
 </head>
-
-<body>
-
-<header class="header">
-    <a class="logo" href="#home">morld<span>.</span></a>
-
-    <nav class="nav">
-        <a href="#home">Home</a>
-        <a href="#projects">Projects</a>
-        <a href="#notes">Notes</a>
-        <a href="#about">About</a>
-    </nav>
-</header>
-
-<main>
-
-    <!-- Hero -->
-
-    <section class="hero" id="home">
-
-        <p class="eyebrow">PERSONAL WEBSITE</p>
-
-        <h1>
-            Hello,<br>
-            I'm <span>morld.</span>
-        </h1>
-
-        <p class="description">
-            Exploring computer science, mathematics,
-            algorithms and artificial intelligence.
-        </p>
-
-        <div class="hero-links">
-            <a href="#projects" class="button primary">
-                Explore Projects ↗
-            </a>
-
-            <a href="#about" class="button secondary">
-                About Me
-            </a>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="wrap bar">
+            <button hidden class="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+            <nav id="navigation" aria-label="Main">
+                <a href="/" aria-current="page">Home</a>
+                <a href="/projects/">Projects</a>
+                <a href="/research/">Research</a>
+                <a href="/blog/">Blog</a>
+                <a href="/notes/">Notes</a>
+                <a href="/about/">About</a>
+            </nav>
+            <a class="github" href="https://github.com/morld-han">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         </div>
-
-    </section>
-
-
-    <!-- Projects -->
-
-    <section class="section" id="projects">
-
-        <div class="section-heading">
-            <p class="eyebrow">01 / SELECTED WORK</p>
-            <h2>Projects</h2>
-        </div>
-
-        <div class="grid">
-
-            <article class="card">
-                <p class="card-tag">CRYPTOGRAPHY</p>
-                <h3>mxchacha</h3>
-                <p>
-                    An implementation of XChaCha
-                    and related cryptographic functionality.
-                </p>
-
-                <a href="https://github.com/morld-han/mxchacha"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View Repository ↗
-                </a>
+    </header>
+    <main id="main">
+        <section class="hero" id="home">
+            <div class="wrap intro">
+                <div class="copy">
+                    <h1>Ideas, systems<br>and <span>experiments.</span></h1>
+                    <p class="lead">Exploring computer science, mathematics, algorithms and artificial intelligence.</p>
+                    <div class="actions">
+                        <a class="button primary" href="/projects/">Explore projects <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+                        <a class="button" href="/research/">Research</a>
+                    </div>
+                </div>
+                <figure class="field" aria-hidden="true">
+                    <canvas></canvas>
+                    <figcaption>FIG. 01 &nbsp; / &nbsp; SIGNAL FIELD</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="wrap section" id="projects">
+            <div class="heading">
+                <h2><span class="number">01 /</span>Selected projects</h2>
+                <a class="link" href="/projects/">All projects <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <div class="category">
+                        <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10h12q2 0 2 2v8q0 2-2 2H6q-2 0-2-2v-8q0-2 2-2ZM7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg></span>
+                        <span class="label">Cryptography</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </div>
+                    <h3><a href="https://github.com/morld-han/mxchacha" aria-label="mxchacha repository on GitHub">mxchacha</a></h3>
+                    <p>A Windows app and command-line tool for encrypting and decrypting XCH2 files.</p>
+                    <div class="tags"><span>C++</span><span>libsodium</span><span>XChaCha20-Poly1305</span></div>
+                </article>
+                <article class="card">
+                    <div class="category">
+                        <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></svg></span>
+                        <span class="label">Web development</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </div>
+                    <h3><a href="https://github.com/morld-han/morld-han.github.io" aria-label="Blue Signal repository on GitHub">Blue Signal</a></h3>
+                    <p>A static website for software projects, research questions and technical notes.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                </article>
+            </div>
+        </section>
+        <section class="wrap section" id="research">
+            <div class="heading">
+                <h2><span class="number">02 /</span>Research areas</h2>
+                <a class="link" href="/research/">Explore research <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            </div>
+            <div class="grid">
+                <article class="card area">
+                    <h3>Artificial intelligence</h3>
+                    <p>How does the architecture of a model change what it can learn from the same data?</p>
+                </article>
+                <article class="card area">
+                    <h3>Mathematics</h3>
+                    <p>How can a mathematical proof explain why a computational method works?</p>
+                </article>
+                <article class="card area">
+                    <h3>Algorithms</h3>
+                    <p>When is it worth using more memory to reduce the running time of an algorithm?</p>
+                </article>
+                <article class="card area">
+                    <h3>Cryptography</h3>
+                    <p>How can a program check the integrity of a large file while reading it in small chunks?</p>
+                </article>
+            </div>
+        </section>
+        <section class="wrap section" id="blog">
+            <div class="heading">
+                <h2><span class="number">03 /</span>Latest posts</h2>
+                <a class="link" href="/blog/">All posts <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            </div>
+            <!-- posts:start -->
+            <article class="entry" lang="zh-CN">
+                <time datetime="2026-12-13">2026-12-13</time>
+                <div>
+                    <h2><a href="/blog/my-first-math/">数学公式测试</a></h2>
+                    <p>测试数学公式排版。</p>
+                </div>
+                <span class="topic">Mathematics</span>
             </article>
 
-            <article class="card">
-                <p class="card-tag">RESEARCH</p>
-                <h3>Experiments</h3>
-                <p>
-                    Research ideas, model architectures
-                    and computational experiments.
-                </p>
-
-                <a href="#notes">Explore Notes ↗</a>
+            <article class="entry" lang="zh-CN">
+                <time datetime="2026-12-13">2026-12-13</time>
+                <div>
+                    <h2><a href="/blog/my-first-post/">Test</a></h2>
+                    <p>博客发布测试。</p>
+                </div>
+                <span class="topic">Test</span>
             </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- Notes -->
-
-    <section class="section" id="notes">
-
-        <div class="section-heading">
-            <p class="eyebrow">02 / KNOWLEDGE</p>
-            <h2>Notes</h2>
-        </div>
-
-        <p class="section-description">
-            Technical notes, mathematical ideas
-            and research records.
-        </p>
-
-    </section>
-
-
-    <!-- About -->
-
-    <section class="section" id="about">
-
-        <div class="section-heading">
-            <p class="eyebrow">03 / INFORMATION</p>
-            <h2>About</h2>
-        </div>
-
-        <p class="section-description">
-            A personal space for projects,
-            research and ideas.
-        </p>
-
-    </section>
-
-</main>
-
-
-<footer class="footer">
-    <p>© <span id="year"></span> morld.</p>
-    <p>Built with HTML, CSS and JavaScript.</p>
-</footer>
-
+            <!-- posts:end -->
+        </section>
+        <section class="wrap section" id="notes">
+            <div class="heading">
+                <h2><span class="number">04 /</span>Recent notes</h2>
+                <a class="link" href="/notes/">All notes <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            </div>
+            <p class="note">No notes published yet.</p>
+        </section>
+    </main>
+    <footer class="wrap footer">
+        <p>© <span id="year"></span> Blue Signal. Built with HTML, CSS and JavaScript.</p>
+        <a href="#top">Back to top ↑</a>
+    </footer>
 </body>
 </html>

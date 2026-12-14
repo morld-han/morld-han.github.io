@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About · Blue Signal</title>
+    <meta name="description" content="About Blue Signal and its source code.">
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/layout.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/pages.css">
+    <script defer src="/assets/js/navigation.js"></script>
+    <script defer src="/assets/js/main.js"></script>
+</head>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="wrap bar">
+            <button hidden class="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+            <nav id="navigation" aria-label="Main">
+                <a href="/">Home</a>
+                <a href="/projects/">Projects</a>
+                <a href="/research/">Research</a>
+                <a href="/blog/">Blog</a>
+                <a href="/notes/">Notes</a>
+                <a href="/about/" aria-current="page">About</a>
+            </nav>
+            <a class="github" href="https://github.com/morld-han">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+    </header>
+    <main id="main">
+        <div class="wrap page-head">
+            <h1>About Blue Signal</h1>
+            <p class="lead">Blue Signal brings together software projects, open research questions and technical notes.</p>
+        </div>
+        <section class="wrap section">
+            <h2>Site source</h2>
+            <p class="lead">The site uses HTML, CSS and vanilla JavaScript. Its source code is available on <a class="link" href="https://github.com/morld-han/morld-han.github.io">GitHub ↗</a>.</p>
+        </section>
+        <section class="wrap section">
+            <h2>Third-party licenses</h2>
+            <p class="lead">MathJax 3.2.2 renders equations in the browser.
+                <a class="link" href="/assets/vendor/mathjax/LICENSE.txt">Apache License 2.0</a>
+            </p>
+            <p class="lead">Mistune 3.2.0 converts Markdown to HTML during publishing.
+                <a class="link" href="/assets/vendor/mistune/LICENSE.txt">BSD 3-Clause License</a>
+            </p>
+        </section>
+    </main>
+    <footer class="wrap footer">
+        <p>© <span id="year"></span> Blue Signal. Built with HTML, CSS and JavaScript.</p>
+        <a href="#top">Back to top ↑</a>
+    </footer>
+</body>
+</html>
